@@ -1,0 +1,7 @@
+## Interface: 16001
+## Title: Переводчик
+## Notes: Перевод русского и английского чата
+## Version: 1.0.0
+Phrases.lua
+Translate.lua
+Chat.lua
